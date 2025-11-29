@@ -1,0 +1,26 @@
+group	label	showSelected1
+1	Cluster 35: 10/1336 pixels shown, logFC -4.0 to 4.3, log10(p) 0.0 to 2.9	35
+1	Cluster 65: 9/2480 pixels shown, logFC -4.0 to 4.2, log10(p) 0.0 to 2.7	65
+1	Cluster 131: 748/5281 pixels shown, logFC -4.2 to 5.2, log10(p) 0.0 to 6.9	131
+1	Cluster 163: 1047/7449 pixels shown, logFC -4.0 to 4.4, log10(p) 0.0 to 3.1	163
+1	Cluster 497: 85/794 pixels shown, logFC -3.8 to 4.0, log10(p) 0.0 to 3.4	497
+1	Cluster 608: 834/1595 pixels shown, logFC -4.0 to 5.3, log10(p) 0.0 to 5.2	608
+1	Cluster 663: 22/896 pixels shown, logFC -3.4 to 4.4, log10(p) 0.0 to 3.1	663
+1	Cluster 892: 70/98 pixels shown, logFC -2.9 to 3.8, log10(p) 0.1 to 2.0	892
+1	Cluster 1104: 12/233 pixels shown, logFC -3.6 to 3.8, log10(p) 0.0 to 2.0	1104
+1	Cluster 1177: 6/3234 pixels shown, logFC -3.6 to 4.8, log10(p) 0.0 to 3.8	1177
+1	Cluster 1261: 617/624 pixels shown, logFC -3.4 to 4.4, log10(p) 0.0 to 3.1	1261
+1	Cluster 1359: 78/78 pixels shown, logFC -2.9 to 4.8, log10(p) 0.0 to 3.7	1359
+1	Cluster 1601: 365/749 pixels shown, logFC -4.1 to 3.8, log10(p) 0.0 to 2.2	1601
+1	Cluster 1650: 85/184 pixels shown, logFC -3.9 to 3.8, log10(p) 0.0 to 2.0	1650
+1	Cluster 1725: 141/482 pixels shown, logFC -3.0 to 4.3, log10(p) 0.0 to 2.8	1725
+1	Cluster 2032: 2/126 pixels shown, logFC -2.9 to 3.8, log10(p) 0.1 to 2.2	2032
+1	Cluster 2053: 4/58 pixels shown, logFC -2.9 to 2.6, log10(p) 0.0 to 1.0	2053
+1	Cluster 2112: 21/112 pixels shown, logFC -4.0 to 2.1, log10(p) 0.0 to 1.9	2112
+1	Cluster 2469: 53/53 pixels shown, logFC -3.6 to 2.0, log10(p) 0.0 to 1.6	2469
+1	Cluster 2622: 173/173 pixels shown, logFC -4.0 to 4.0, log10(p) 0.0 to 2.4	2622
+1	Cluster 3515: 89/108 pixels shown, logFC -3.6 to 2.6, log10(p) 0.0 to 1.6	3515
+1	Cluster 3604: 42/52 pixels shown, logFC -1.1 to 3.8, log10(p) 0.1 to 2.5	3604
+1	Cluster 4203: 398/398 pixels shown, logFC -3.8 to 4.2, log10(p) 0.0 to 2.7	4203
+1	Cluster 4435: 20/20 pixels shown, logFC -2.6 to 0.5, log10(p) 0.0 to 0.8	4435
+1	Cluster 5246: 10/10 pixels shown, logFC 1.7 to 4.0, log10(p) 0.7 to 2.3	5246
